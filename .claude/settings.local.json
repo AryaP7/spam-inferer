@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python data/fetch.py)",
+      "Bash(python spam.py \"Congratulations! You've won a free iPhone. Click now to claim your prize!\" -v)",
+      "Bash(python spam.py \"Hey, are we still on for dinner tonight?\" -v)",
+      "Bash(python spam.py --eval)",
+      "Bash(pip install *)",
+      "Bash(python app.py)",
+      "Bash(curl -s -X POST http://localhost:5000/api/classify -H \"Content-Type: application/json\" -d '{\"message\":\"Congratulations you won a free prize call now\"}')",
+      "Bash(curl -s http://localhost:5000/api/stats)"
+    ]
+  }
+}
